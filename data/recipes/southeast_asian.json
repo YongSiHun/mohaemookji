@@ -662,7 +662,8 @@
           "flavorLevels": {
             "spicy": 3,
             "umami": 4
-          }
+          },
+          "description": "잘게 다진 돼지고기를 마늘과 고추로 볶고 마지막에 바질을 넣어 향을 살린 뒤 밥에 얹습니다."
         },
         {
           "id": "southeast_asian_d0c430f79303",
@@ -1019,7 +1020,8 @@
           "flavorLevels": {
             "spicy": 2,
             "rich": 4
-          }
+          },
+          "description": "그린커리페이스트를 코코넛밀크에 풀어 닭고기와 가지를 익히고 피시소스로 간합니다."
         },
         {
           "id": "southeast_asian_cfa14158f556",
@@ -1554,7 +1556,8 @@
           "flavorLevels": {
             "refreshing": 3,
             "savory": 3
-          }
+          },
+          "description": "껍질이 바삭한 바게트에 돼지고기와 새콤하게 절인 당근·무를 채우고 고수를 곁들이는 베트남식 샌드위치입니다."
         }
       ]
     },

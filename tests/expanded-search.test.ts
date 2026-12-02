@@ -129,7 +129,7 @@ test('추천 개수 제한·중복 방지·기존 제안 교체', () => {
   assert.deepEqual(pickRecommendedKeywords([], 6), []);
   assert.equal(pickRecommendedKeywords(['두부', '두부'], 6).length, 1);
 });
-test('실제 2,520개 데이터 버전·권역·동일 메뉴 중복 검증', async () => {
+test('실제 2,544개 데이터 버전·권역·동일 메뉴 중복 검증', async () => {
   const content = await readFile(
     new URL('../public/data/recipe_index.json', import.meta.url),
     'utf8',
@@ -138,10 +138,10 @@ test('실제 2,520개 데이터 버전·권역·동일 메뉴 중복 검증', as
   const manifest = JSON.parse(
     await readFile(new URL('../public/data/manifest.json', import.meta.url), 'utf8'),
   );
-  assert.equal(data.length, 2520);
-  assert.equal(manifest.count, 2520);
+  assert.equal(data.length, 2544);
+  assert.equal(manifest.count, 2544);
   assert.equal(manifest.version, createHash('sha256').update(content).digest('hex'));
-  assert.equal(new Set(data.map((r) => r.id)).size, 2520);
+  assert.equal(new Set(data.map((r) => r.id)).size, 2544);
   assert.equal(
     new Set(
       data.map((r) =>
@@ -151,7 +151,7 @@ test('실제 2,520개 데이터 버전·권역·동일 메뉴 중복 검증', as
           .toLowerCase(),
       ),
     ).size,
-    2520,
+    2544,
   );
   const counts: Record<string, number> = {};
   for (const recipe of data) counts[recipe.cuisine] = (counts[recipe.cuisine] ?? 0) + 1;
@@ -159,13 +159,13 @@ test('실제 2,520개 데이터 버전·권역·동일 메뉴 중복 검증', as
     chinese: 224,
     indian: 130,
     japanese: 260,
-    korean: 758,
+    korean: 782,
     other: 314,
     southeast_asian: 140,
     western: 694,
   });
 });
-test('실제 2,520개 검색 결과 Cursor 전체 순회', async () => {
+test('실제 2,544개 검색 결과 Cursor 전체 순회', async () => {
   const data = JSON.parse(
     await readFile(new URL('../public/data/recipe_index.json', import.meta.url), 'utf8'),
   ) as Recipe[];

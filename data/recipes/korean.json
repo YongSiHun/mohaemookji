@@ -253,7 +253,8 @@
           "flavorLevels": {
             "spicy": 1,
             "savory": 3
-          }
+          },
+          "description": "베이컨을 먼저 볶아 기름을 낸 뒤 잘게 썬 김치와 밥을 넣어 볶습니다."
         },
         {
           "id": "cheese_kimchi_rice",
@@ -415,6 +416,28 @@
           "flavorLevels": {
             "spicy": 1,
             "umami": 3
+          }
+        },
+        {
+          "id": "kimchi_dubujeon",
+          "name": "김치두부전",
+          "flavors": [
+            "sour",
+            "savory"
+          ],
+          "ingredients": [
+            "김치",
+            "두부",
+            "계란",
+            "부침가루"
+          ],
+          "seasonings": [
+            "식용유"
+          ],
+          "description": "잘게 다진 김치와 물기를 짜서 으깬 두부를 섞어 작고 도톰하게 부칩니다.",
+          "flavorLevels": {
+            "sour": 2,
+            "savory": 3
           }
         }
       ]
@@ -1596,6 +1619,28 @@
             "light": 4,
             "umami": 3
           }
+        },
+        {
+          "id": "gamja_kkwari_jorim",
+          "name": "꽈리고추 감자조림",
+          "flavors": [
+            "sweet",
+            "salty"
+          ],
+          "ingredients": [
+            "감자",
+            "꽈리고추"
+          ],
+          "seasonings": [
+            "간장",
+            "조청",
+            "식용유"
+          ],
+          "description": "한입 크기로 썬 감자를 간장에 졸이다가 꽈리고추를 넣어 풋풋한 향을 살립니다.",
+          "flavorLevels": {
+            "sweet": 2,
+            "salty": 3
+          }
         }
       ]
     },
@@ -1807,6 +1852,52 @@
           "flavorLevels": {
             "spicy": 3,
             "umami": 4
+          }
+        },
+        {
+          "id": "dubu_ssukgat_jeon",
+          "name": "쑥갓두부전",
+          "flavors": [
+            "light",
+            "savory"
+          ],
+          "ingredients": [
+            "두부",
+            "쑥갓",
+            "계란",
+            "부침가루"
+          ],
+          "seasonings": [
+            "소금",
+            "식용유"
+          ],
+          "description": "물기를 짠 두부에 잘게 썬 쑥갓과 계란을 섞어 한 숟갈씩 떠서 부칩니다.",
+          "flavorLevels": {
+            "light": 3,
+            "savory": 2
+          }
+        },
+        {
+          "id": "dallae_dubu_gui",
+          "name": "달래양념 두부구이",
+          "flavors": [
+            "savory",
+            "umami"
+          ],
+          "ingredients": [
+            "두부",
+            "달래"
+          ],
+          "seasonings": [
+            "간장",
+            "참기름",
+            "고춧가루",
+            "식용유"
+          ],
+          "description": "도톰하게 썬 두부를 노릇하게 굽고 송송 썬 달래를 섞은 양념간장을 끼얹습니다.",
+          "flavorLevels": {
+            "savory": 3,
+            "umami": 2
           }
         }
       ]
@@ -2065,6 +2156,28 @@
           "flavorLevels": {
             "savory": 4,
             "umami": 3
+          }
+        },
+        {
+          "id": "gyeran_jjim_ttukbaegi_cheese",
+          "name": "치즈 계란찜",
+          "flavors": [
+            "savory",
+            "light"
+          ],
+          "ingredients": [
+            "계란",
+            "모차렐라치즈",
+            "대파"
+          ],
+          "seasonings": [
+            "소금",
+            "참기름"
+          ],
+          "description": "부드럽게 익힌 계란찜 위에 모차렐라 치즈를 올리고 뚜껑을 덮어 녹입니다.",
+          "flavorLevels": {
+            "savory": 3,
+            "light": 2
           }
         }
       ]
@@ -4718,7 +4831,8 @@
           "flavorLevels": {
             "light": 4,
             "clean": 4
-          }
+          },
+          "description": "멸치로 우린 맑은 국물에 소면을 말고 애호박채와 계란지단을 얹습니다."
         },
         {
           "id": "korean_e156015758fb",
@@ -4966,6 +5080,31 @@
           "flavorLevels": {
             "clean": 3,
             "umami": 4
+          }
+        },
+        {
+          "id": "eomuk_japchae",
+          "name": "어묵잡채",
+          "flavors": [
+            "umami",
+            "sweet"
+          ],
+          "ingredients": [
+            "어묵",
+            "당면",
+            "양파",
+            "당근"
+          ],
+          "seasonings": [
+            "간장",
+            "설탕",
+            "참기름",
+            "식용유"
+          ],
+          "description": "가늘게 채 썬 어묵과 채소를 볶아 삶은 당면과 섞고 간장으로 간합니다.",
+          "flavorLevels": {
+            "umami": 3,
+            "sweet": 2
           }
         }
       ]
@@ -5484,7 +5623,8 @@
           "flavorLevels": {
             "bitter": 2,
             "savory": 4
-          }
+          },
+          "description": "부드러운 도토리묵에 오이와 상추를 곁들이고 간장과 식초로 새콤하게 무칩니다."
         },
         {
           "id": "korean_acorn_jelly_cold_soup",
@@ -6259,6 +6399,28 @@
             "spicy": 3,
             "umami": 4
           }
+        },
+        {
+          "id": "deulkkae_muwon",
+          "name": "들깨 무나물볶음",
+          "flavors": [
+            "savory",
+            "light"
+          ],
+          "ingredients": [
+            "무",
+            "대파"
+          ],
+          "seasonings": [
+            "들기름",
+            "들깻가루",
+            "국간장"
+          ],
+          "description": "채 썬 무를 들기름에 볶다가 물을 조금 부어 익히고 들깻가루를 넣어 촉촉하게 마무리합니다.",
+          "flavorLevels": {
+            "savory": 4,
+            "light": 2
+          }
         }
       ]
     },
@@ -6788,6 +6950,30 @@
           "description": "도톰하게 썬 배추를 들기름에 노릇하게 구워 단맛을 살리는 요리.",
           "flavorLevels": {
             "savory": 4,
+            "umami": 3
+          }
+        },
+        {
+          "id": "baechu_sogogi_mille",
+          "name": "소고기 배추말이찜",
+          "flavors": [
+            "light",
+            "umami"
+          ],
+          "ingredients": [
+            "배추",
+            "소고기",
+            "숙주",
+            "팽이버섯"
+          ],
+          "seasonings": [
+            "간장",
+            "식초",
+            "겨자"
+          ],
+          "description": "데친 배춧잎으로 얇은 소고기와 숙주, 팽이버섯을 말아 찐 뒤 겨자간장에 찍어 먹습니다.",
+          "flavorLevels": {
+            "light": 3,
             "umami": 3
           }
         }
@@ -8391,6 +8577,30 @@
             "clean": 3,
             "umami": 3
           }
+        },
+        {
+          "id": "dwaeji_kongbiji_jeon",
+          "name": "돼지고기 콩비지전",
+          "flavors": [
+            "savory",
+            "rich"
+          ],
+          "ingredients": [
+            "콩비지",
+            "돼지고기",
+            "부추",
+            "부침가루"
+          ],
+          "seasonings": [
+            "소금",
+            "후추",
+            "식용유"
+          ],
+          "description": "콩비지에 다진 돼지고기와 부추를 섞어 납작하게 빚고 속까지 익도록 앞뒤로 부칩니다.",
+          "flavorLevels": {
+            "savory": 4,
+            "rich": 2
+          }
         }
       ]
     },
@@ -9547,6 +9757,31 @@
             "rich": 3,
             "umami": 4
           }
+        },
+        {
+          "id": "chamchi_yachaejeon",
+          "name": "참치채소전",
+          "flavors": [
+            "savory",
+            "umami"
+          ],
+          "ingredients": [
+            "참치",
+            "양파",
+            "당근",
+            "계란",
+            "부침가루"
+          ],
+          "seasonings": [
+            "소금",
+            "후추",
+            "식용유"
+          ],
+          "description": "기름을 뺀 참치에 다진 채소와 계란을 섞어 한입 크기로 노릇하게 부칩니다.",
+          "flavorLevels": {
+            "savory": 3,
+            "umami": 2
+          }
         }
       ]
     },
@@ -9709,6 +9944,30 @@
           "flavorLevels": {
             "light": 4,
             "umami": 3
+          }
+        },
+        {
+          "id": "aehobak_gukssu",
+          "name": "애호박 비빔국수",
+          "flavors": [
+            "light",
+            "savory"
+          ],
+          "ingredients": [
+            "애호박",
+            "소면",
+            "쪽파"
+          ],
+          "seasonings": [
+            "간장",
+            "참기름",
+            "식용유",
+            "깨"
+          ],
+          "description": "가늘게 채 썬 애호박을 볶아 소면에 얹고 쪽파와 참기름을 넣은 간장 양념에 비빕니다.",
+          "flavorLevels": {
+            "light": 3,
+            "savory": 3
           }
         }
       ]
@@ -10492,6 +10751,28 @@
           "flavorLevels": {
             "savory": 4,
             "umami": 3
+          }
+        },
+        {
+          "id": "sae_songyi_butter_jangjorim",
+          "name": "새송이버섯 버터장조림",
+          "flavors": [
+            "umami",
+            "savory"
+          ],
+          "ingredients": [
+            "새송이버섯",
+            "마늘"
+          ],
+          "seasonings": [
+            "버터",
+            "간장",
+            "설탕"
+          ],
+          "description": "새송이버섯을 결대로 찢어 마늘과 간장에 졸인 뒤 버터를 녹여 윤기를 냅니다.",
+          "flavorLevels": {
+            "umami": 3,
+            "savory": 3
           }
         }
       ]
@@ -11796,6 +12077,30 @@
             "savory": 3,
             "umami": 3
           }
+        },
+        {
+          "id": "geon_saewu_muchim",
+          "name": "건새우고추장무침",
+          "flavors": [
+            "umami",
+            "spicy",
+            "sweet"
+          ],
+          "ingredients": [
+            "건새우"
+          ],
+          "seasonings": [
+            "고추장",
+            "조청",
+            "참기름",
+            "깨"
+          ],
+          "description": "마른 팬에서 바삭하게 덖은 건새우를 조청을 섞은 고추장 양념에 가볍게 버무립니다.",
+          "flavorLevels": {
+            "umami": 4,
+            "spicy": 2,
+            "sweet": 2
+          }
         }
       ]
     },
@@ -12845,6 +13150,29 @@
             "spicy": 1,
             "umami": 5
           }
+        },
+        {
+          "id": "siraegi_jijim",
+          "name": "시래기된장지짐",
+          "flavors": [
+            "umami",
+            "savory"
+          ],
+          "ingredients": [
+            "시래기",
+            "멸치",
+            "대파"
+          ],
+          "seasonings": [
+            "된장",
+            "들기름",
+            "다진 마늘"
+          ],
+          "description": "삶은 시래기에 된장과 들기름을 넣어 주무른 뒤 멸치 국물을 자작하게 부어 푹 익힙니다.",
+          "flavorLevels": {
+            "umami": 4,
+            "savory": 2
+          }
         }
       ]
     },
@@ -12894,6 +13222,30 @@
             "spicy": 3,
             "sweet_sour": 4,
             "refreshing": 4
+          }
+        },
+        {
+          "id": "doraji_gangjeong",
+          "name": "도라지강정",
+          "flavors": [
+            "sweet",
+            "spicy",
+            "bitter"
+          ],
+          "ingredients": [
+            "도라지",
+            "전분"
+          ],
+          "seasonings": [
+            "고추장",
+            "조청",
+            "식용유"
+          ],
+          "description": "도라지에 전분을 묻혀 바삭하게 튀긴 뒤 고추장과 조청을 끓인 양념에 버무립니다.",
+          "flavorLevels": {
+            "sweet": 3,
+            "spicy": 2,
+            "bitter": 1
           }
         }
       ]
@@ -13018,6 +13370,28 @@
           "flavorLevels": {
             "savory": 4,
             "light": 4
+          }
+        },
+        {
+          "id": "kkaetip_sun_dubu",
+          "name": "깻순두부무침",
+          "flavors": [
+            "savory",
+            "light"
+          ],
+          "ingredients": [
+            "깻순",
+            "두부"
+          ],
+          "seasonings": [
+            "국간장",
+            "들기름",
+            "깨"
+          ],
+          "description": "데친 깻순과 물기를 짠 두부를 함께 무쳐 깻잎 향과 부드러운 식감을 살립니다.",
+          "flavorLevels": {
+            "savory": 3,
+            "light": 2
           }
         }
       ]
@@ -14314,6 +14688,28 @@
             "savory": 4,
             "umami": 3
           }
+        },
+        {
+          "id": "pa_gim_muchim",
+          "name": "쪽파김무침",
+          "flavors": [
+            "savory",
+            "umami"
+          ],
+          "ingredients": [
+            "쪽파",
+            "김"
+          ],
+          "seasonings": [
+            "국간장",
+            "참기름",
+            "깨"
+          ],
+          "description": "살짝 데친 쪽파를 먹기 좋게 잘라 구운 김을 부숴 넣고 참기름에 버무립니다.",
+          "flavorLevels": {
+            "savory": 3,
+            "umami": 2
+          }
         }
       ]
     },
@@ -15570,6 +15966,50 @@
           "flavorLevels": {
             "savory": 4,
             "umami": 3
+          }
+        },
+        {
+          "id": "geon_chwinamul_bap",
+          "name": "건취나물밥",
+          "flavors": [
+            "savory",
+            "light"
+          ],
+          "ingredients": [
+            "쌀",
+            "건취나물"
+          ],
+          "seasonings": [
+            "들기름",
+            "국간장"
+          ],
+          "description": "불려서 삶은 건취나물을 들기름과 국간장에 무쳐 쌀 위에 얹고 함께 밥을 짓습니다.",
+          "flavorLevels": {
+            "savory": 3,
+            "light": 2
+          }
+        },
+        {
+          "id": "buchu_gulbap",
+          "name": "부추굴밥",
+          "flavors": [
+            "umami",
+            "clean"
+          ],
+          "ingredients": [
+            "쌀",
+            "굴",
+            "부추",
+            "무"
+          ],
+          "seasonings": [
+            "간장",
+            "참기름"
+          ],
+          "description": "무채와 굴을 넣어 지은 밥에 잘게 썬 부추를 섞은 양념간장을 곁들입니다.",
+          "flavorLevels": {
+            "umami": 4,
+            "clean": 2
           }
         }
       ]
@@ -18910,6 +19350,145 @@
           "flavorLevels": {
             "light": 4,
             "savory": 2
+          }
+        }
+      ]
+    },
+    "잔멸치": {
+      "name": "잔멸치",
+      "recipes": [
+        {
+          "id": "myeolchi_hodu_bokkeum",
+          "name": "호두잔멸치볶음",
+          "flavors": [
+            "savory",
+            "salty",
+            "sweet"
+          ],
+          "ingredients": [
+            "잔멸치",
+            "호두"
+          ],
+          "seasonings": [
+            "간장",
+            "올리고당",
+            "식용유"
+          ],
+          "description": "호두와 잔멸치를 따로 덖어 바삭하게 만든 뒤 간장과 올리고당으로 얇게 코팅합니다.",
+          "flavorLevels": {
+            "savory": 4,
+            "salty": 2,
+            "sweet": 2
+          }
+        }
+      ]
+    },
+    "자반고등어": {
+      "name": "자반고등어",
+      "recipes": [
+        {
+          "id": "jaban_godeungeo_jjim",
+          "name": "자반고등어찜",
+          "flavors": [
+            "salty",
+            "umami"
+          ],
+          "ingredients": [
+            "자반고등어",
+            "대파",
+            "양파"
+          ],
+          "seasonings": [
+            "고춧가루",
+            "다진 마늘",
+            "맛술"
+          ],
+          "description": "양파를 깐 냄비에 자반고등어를 얹고 대파와 고춧가루를 더해 촉촉하게 쪄냅니다.",
+          "flavorLevels": {
+            "salty": 3,
+            "umami": 3
+          }
+        }
+      ]
+    },
+    "무장아찌": {
+      "name": "무장아찌",
+      "recipes": [
+        {
+          "id": "mu_chae_jangajji",
+          "name": "무장아찌무침",
+          "flavors": [
+            "salty",
+            "savory"
+          ],
+          "ingredients": [
+            "무장아찌",
+            "쪽파"
+          ],
+          "seasonings": [
+            "참기름",
+            "고춧가루",
+            "깨"
+          ],
+          "description": "얇게 썬 무장아찌의 물기를 짜고 쪽파와 참기름을 넣어 꼬들꼬들하게 무칩니다.",
+          "flavorLevels": {
+            "salty": 3,
+            "savory": 2
+          }
+        }
+      ]
+    },
+    "콩잎": {
+      "name": "콩잎",
+      "recipes": [
+        {
+          "id": "kongip_jangajji",
+          "name": "콩잎장아찌",
+          "flavors": [
+            "salty",
+            "sour"
+          ],
+          "ingredients": [
+            "콩잎"
+          ],
+          "seasonings": [
+            "간장",
+            "식초",
+            "설탕"
+          ],
+          "description": "콩잎을 겹겹이 포개어 새콤한 간장 절임물에 담그는 밑반찬입니다.",
+          "flavorLevels": {
+            "salty": 3,
+            "sour": 2
+          }
+        }
+      ]
+    },
+    "황태채": {
+      "name": "황태채",
+      "recipes": [
+        {
+          "id": "hwangtae_gukbap",
+          "name": "황태국밥",
+          "flavors": [
+            "clean",
+            "umami"
+          ],
+          "ingredients": [
+            "황태채",
+            "무",
+            "계란",
+            "대파",
+            "밥"
+          ],
+          "seasonings": [
+            "들기름",
+            "새우젓"
+          ],
+          "description": "황태채와 무를 들기름에 볶아 국물을 우리고 계란을 풀어 넣은 뒤 밥에 넉넉히 부어 냅니다.",
+          "flavorLevels": {
+            "clean": 3,
+            "umami": 3
           }
         }
       ]

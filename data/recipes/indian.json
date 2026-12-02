@@ -26,7 +26,8 @@
           "flavorLevels": {
             "rich": 4,
             "savory": 4
-          }
+          },
+          "description": "향신료를 넣어 익힌 닭고기를 토마토소스에 끓이고 버터와 생크림을 더해 부드럽게 마무리합니다."
         },
         {
           "id": "indian_b1b08627042e",
@@ -460,7 +461,8 @@
           "flavorLevels": {
             "spicy": 1,
             "savory": 3
-          }
+          },
+          "description": "감자와 콜리플라워에 큐민과 강황 향을 입히고 토마토를 넣어 채소가 부드러워질 때까지 익힙니다."
         },
         {
           "id": "indian_6b2133cd7335",
@@ -638,7 +640,8 @@
           "flavorLevels": {
             "spicy": 1,
             "rich": 4
-          }
+          },
+          "description": "요거트와 향신료에 재운 닭고기 위에 바스마티쌀과 볶은 양파를 층층이 얹어 뜸을 들입니다."
         },
         {
           "id": "indian_a61b70c0e397",

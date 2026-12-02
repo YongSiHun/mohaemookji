@@ -3199,7 +3199,8 @@
           "flavorLevels": {
             "rich": 4,
             "umami": 5
-          }
+          },
+          "description": "소고기와 양송이버섯을 버터에 볶은 뒤 카레를 넣고 끓여 따뜻한 밥에 곁들입니다."
         },
         {
           "id": "chicken_tomato_curry_rice",
@@ -3340,7 +3341,8 @@
           "flavorLevels": {
             "sweet": 3,
             "rich": 3
-          }
+          },
+          "description": "버터에 볶은 양파와 잘게 간 사과가 은은한 단맛을 내는 카레라이스입니다."
         },
         {
           "id": "cheese_baked_curry_rice",
@@ -3364,7 +3366,8 @@
           "flavorLevels": {
             "savory": 4,
             "rich": 5
-          }
+          },
+          "description": "밥에 돼지고기 카레를 끼얹고 모차렐라 치즈를 덮어 윗면이 노릇해질 때까지 굽습니다."
         },
         {
           "id": "lamb_eggplant_curry_rice",

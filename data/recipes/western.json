@@ -86,7 +86,8 @@
           "flavorLevels": {
             "savory": 3,
             "light": 3
-          }
+          },
+          "description": "마늘과 페페론치노를 올리브유에 천천히 익혀 향을 낸 뒤 스파게티와 면수를 넣어 버무립니다."
         },
         {
           "id": "carbonara",
@@ -108,7 +109,8 @@
           "flavorLevels": {
             "rich": 4,
             "savory": 4
-          }
+          },
+          "description": "판체타를 볶은 팬에 스파게티를 넣고 불에서 내린 뒤 계란과 페코리노 치즈를 섞어 면에 입힙니다."
         },
         {
           "id": "tomato_pasta",
@@ -178,7 +180,8 @@
           "flavorLevels": {
             "rich": 3,
             "umami": 3
-          }
+          },
+          "description": "잘게 다진 양파와 당근을 소고기와 함께 볶고 토마토를 넣어 뭉근히 끓인 소스를 스파게티에 얹습니다."
         },
         {
           "id": "western_c0d7791988b7",

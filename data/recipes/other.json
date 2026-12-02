@@ -499,7 +499,8 @@
           ],
           "flavorLevels": {
             "savory": 3
-          }
+          },
+          "description": "불린 병아리콩에 파슬리와 큐민을 넣어 갈고 한입 크기로 빚어 겉이 바삭하게 튀깁니다."
         },
         {
           "id": "other_43b72c8158b6",
@@ -671,7 +672,8 @@
           "flavorLevels": {
             "refreshing": 4,
             "savory": 3
-          }
+          },
+          "description": "잘 익은 아보카도를 굵게 으깨고 잘게 썬 토마토와 양파, 라임즙을 섞는 멕시코식 딥입니다."
         },
         {
           "id": "other_avocado_jang",
@@ -727,7 +729,8 @@
           "flavorLevels": {
             "spicy": 1,
             "rich": 3
-          }
+          },
+          "description": "소고기와 양파를 볶다가 토마토와 강낭콩을 넣고 큐민과 고춧가루로 향을 내 걸쭉하게 끓입니다."
         },
         {
           "id": "other_4a1a6c1be564",
