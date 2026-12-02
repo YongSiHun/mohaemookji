@@ -2868,6 +2868,54 @@
             "savory": 4,
             "umami": 3
           }
+        },
+        {
+          "id": "vietnamese_lemongrass_tofu",
+          "name": "베트남식 레몬그라스 두부구이",
+          "flavors": [
+            "savory",
+            "spicy"
+          ],
+          "ingredients": [
+            "두부",
+            "레몬그라스",
+            "마늘",
+            "고추"
+          ],
+          "seasonings": [
+            "간장",
+            "설탕",
+            "식용유"
+          ],
+          "description": "물기를 뺀 두부를 노릇하게 지진 뒤 다진 레몬그라스와 마늘을 볶아 두부에 입힙니다.",
+          "flavorLevels": {
+            "savory": 3,
+            "spicy": 2
+          }
+        },
+        {
+          "id": "vietnamese_stuffed_tofu",
+          "name": "토마토소스 고기소두부",
+          "flavors": [
+            "umami",
+            "sour"
+          ],
+          "ingredients": [
+            "두부",
+            "돼지고기",
+            "토마토",
+            "쪽파"
+          ],
+          "seasonings": [
+            "피시소스",
+            "후추",
+            "식용유"
+          ],
+          "description": "두부 속에 다진 돼지고기를 채워 지진 뒤 으깬 토마토를 끓인 소스에 넣어 익힙니다.",
+          "flavorLevels": {
+            "umami": 4,
+            "sour": 2
+          }
         }
       ]
     },
@@ -2894,6 +2942,30 @@
           "flavorLevels": {
             "savory": 3,
             "greasy": 4
+          }
+        },
+        {
+          "id": "indonesian_tempeh_kecap",
+          "name": "템페 케찹마니스볶음",
+          "flavors": [
+            "sweet",
+            "savory"
+          ],
+          "ingredients": [
+            "템페",
+            "샬롯",
+            "고추",
+            "마늘"
+          ],
+          "seasonings": [
+            "케찹마니스",
+            "식용유",
+            "라임즙"
+          ],
+          "description": "가늘게 썬 템페를 바삭하게 지진 뒤 샬롯과 달콤한 간장 양념에 빠르게 볶습니다.",
+          "flavorLevels": {
+            "sweet": 3,
+            "savory": 4
           }
         }
       ]
@@ -3114,6 +3186,28 @@
           "flavorLevels": {
             "savory": 3,
             "rich": 4
+          }
+        },
+        {
+          "id": "filipino_tortang_talong",
+          "name": "토르탕 탈롱(필리핀식 가지계란전)",
+          "flavors": [
+            "light",
+            "savory"
+          ],
+          "ingredients": [
+            "가지",
+            "계란"
+          ],
+          "seasonings": [
+            "소금",
+            "후추",
+            "식용유"
+          ],
+          "description": "통으로 구운 가지의 껍질을 벗겨 납작하게 편 뒤 계란물에 담가 앞뒤로 지집니다.",
+          "flavorLevels": {
+            "light": 3,
+            "savory": 3
           }
         }
       ]
@@ -3365,6 +3459,27 @@
             "sweet": 4,
             "savory": 4
           }
+        },
+        {
+          "id": "thai_coconut_banana",
+          "name": "코코넛밀크 바나나조림",
+          "flavors": [
+            "sweet",
+            "rich"
+          ],
+          "ingredients": [
+            "바나나",
+            "코코넛밀크"
+          ],
+          "seasonings": [
+            "팜슈거",
+            "소금"
+          ],
+          "description": "단단한 바나나를 큼직하게 썰어 달콤한 코코넛밀크에서 부드러워질 때까지 익힙니다.",
+          "flavorLevels": {
+            "sweet": 4,
+            "rich": 3
+          }
         }
       ]
     },
@@ -3532,6 +3647,36 @@
           "flavorLevels": {
             "bitter": 2,
             "refreshing": 4
+          }
+        }
+      ]
+    },
+    "파인애플": {
+      "name": "파인애플",
+      "recipes": [
+        {
+          "id": "thai_pineapple_shrimp_salad",
+          "name": "태국식 파인애플 새우무침",
+          "flavors": [
+            "sweet_sour",
+            "spicy"
+          ],
+          "ingredients": [
+            "파인애플",
+            "새우",
+            "샬롯",
+            "고수"
+          ],
+          "seasonings": [
+            "피시소스",
+            "라임즙",
+            "고추",
+            "설탕"
+          ],
+          "description": "삶은 새우와 파인애플에 잘게 썬 샬롯을 섞고 라임과 피시소스 양념으로 무칩니다.",
+          "flavorLevels": {
+            "sweet_sour": 4,
+            "spicy": 2
           }
         }
       ]

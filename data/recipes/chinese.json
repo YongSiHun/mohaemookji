@@ -3125,6 +3125,30 @@
             "spicy": 2,
             "sour": 3
           }
+        },
+        {
+          "id": "ginger_scallion_fish",
+          "name": "생강대파 생선살볶음",
+          "flavors": [
+            "clean",
+            "umami"
+          ],
+          "ingredients": [
+            "흰살생선",
+            "대파",
+            "생강",
+            "전분"
+          ],
+          "seasonings": [
+            "소금",
+            "식용유",
+            "맛술"
+          ],
+          "description": "한입 크기 생선살에 전분을 얇게 묻혀 익히고 볶은 생강채와 대파에 버무립니다.",
+          "flavorLevels": {
+            "clean": 3,
+            "umami": 3
+          }
         }
       ]
     },
@@ -4633,6 +4657,30 @@
             "umami": 3
           },
           "description": "돼지고기와 양배추로 속을 채운 만두를 팬에 놓고 전분물을 부어 바닥에 얇고 바삭한 날개를 만듭니다."
+        },
+        {
+          "id": "pork_corn_dumplings",
+          "name": "옥수수 돼지고기물만두",
+          "flavors": [
+            "sweet",
+            "umami"
+          ],
+          "ingredients": [
+            "만두피",
+            "돼지고기",
+            "옥수수",
+            "대파"
+          ],
+          "seasonings": [
+            "간장",
+            "생강즙",
+            "참기름"
+          ],
+          "description": "다진 돼지고기에 옥수수 알을 섞어 만두소를 만들고 얇은 피로 감싸 삶습니다.",
+          "flavorLevels": {
+            "sweet": 2,
+            "umami": 3
+          }
         }
       ]
     },
@@ -5104,6 +5152,29 @@
             "salty": 3,
             "umami": 3
           }
+        },
+        {
+          "id": "sesame_spinach_peanuts",
+          "name": "시금치 땅콩냉채",
+          "flavors": [
+            "sour",
+            "savory"
+          ],
+          "ingredients": [
+            "시금치",
+            "땅콩",
+            "마늘"
+          ],
+          "seasonings": [
+            "흑식초",
+            "간장",
+            "참기름"
+          ],
+          "description": "데친 시금치의 물기를 짜고 볶은 땅콩과 함께 흑식초 양념에 무칩니다.",
+          "flavorLevels": {
+            "sour": 3,
+            "savory": 4
+          }
         }
       ]
     },
@@ -5345,6 +5416,30 @@
             "light": 3,
             "umami": 3
           }
+        },
+        {
+          "id": "scallion_chicken_congee",
+          "name": "닭고기 생강쌀죽",
+          "flavors": [
+            "light",
+            "umami"
+          ],
+          "ingredients": [
+            "쌀",
+            "닭고기",
+            "생강",
+            "쪽파"
+          ],
+          "seasonings": [
+            "소금",
+            "참기름",
+            "흰후추"
+          ],
+          "description": "닭 육수에 쌀이 퍼지도록 끓이고 찢은 닭고기와 가는 생강채, 쪽파를 올립니다.",
+          "flavorLevels": {
+            "light": 4,
+            "umami": 3
+          }
         }
       ]
     },
@@ -5449,6 +5544,29 @@
           "flavorLevels": {
             "spicy": 5,
             "sour": 4
+          }
+        },
+        {
+          "id": "cumin_potato_wedges",
+          "name": "쯔란감자구이",
+          "flavors": [
+            "spicy",
+            "savory"
+          ],
+          "ingredients": [
+            "감자",
+            "쪽파"
+          ],
+          "seasonings": [
+            "큐민",
+            "고춧가루",
+            "소금",
+            "식용유"
+          ],
+          "description": "삶은 감자를 한입 크기로 잘라 팬에 굽고 큐민과 고춧가루를 뿌립니다.",
+          "flavorLevels": {
+            "spicy": 2,
+            "savory": 3
           }
         }
       ]
@@ -5620,6 +5738,35 @@
             "savory": 3
           },
           "description": "불린 흰목이버섯과 연꽃씨를 대추와 함께 푹 끓이고 빙설탕으로 단맛을 내는 중국식 후식입니다."
+        }
+      ]
+    },
+    "바지락": {
+      "name": "바지락",
+      "recipes": [
+        {
+          "id": "black_bean_clams",
+          "name": "검은콩소스 바지락볶음",
+          "flavors": [
+            "umami",
+            "salty"
+          ],
+          "ingredients": [
+            "바지락",
+            "마늘",
+            "대파",
+            "고추"
+          ],
+          "seasonings": [
+            "두시",
+            "간장",
+            "식용유"
+          ],
+          "description": "검은콩 발효 양념인 두시를 마늘과 볶다가 바지락을 넣고 뚜껑을 덮어 익힙니다.",
+          "flavorLevels": {
+            "umami": 4,
+            "salty": 3
+          }
         }
       ]
     }

@@ -43,9 +43,7 @@ function SearchActions({
           <path d="M3 4v6h6" />
           <path d="M3.5 10a8.5 8.5 0 1 1 1.8 8" />
         </svg>
-        <span className="search-reset-tooltip" aria-hidden="true">
-          검색 조건 초기화
-        </span>
+        <span>초기화</span>
       </button>
       <button
         type="submit"

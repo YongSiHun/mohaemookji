@@ -1871,6 +1871,29 @@
             "sweet": 2,
             "savory": 4
           }
+        },
+        {
+          "id": "carrot_paratha",
+          "name": "당근 파라타",
+          "flavors": [
+            "sweet",
+            "savory"
+          ],
+          "ingredients": [
+            "통밀가루",
+            "당근",
+            "고수"
+          ],
+          "seasonings": [
+            "큐민",
+            "소금",
+            "기버터"
+          ],
+          "description": "곱게 간 당근과 고수를 통밀 반죽에 섞어 얇게 밀고 기버터를 두른 팬에서 굽습니다.",
+          "flavorLevels": {
+            "sweet": 2,
+            "savory": 3
+          }
         }
       ]
     },
@@ -2640,6 +2663,30 @@
             "savory": 3,
             "umami": 3
           }
+        },
+        {
+          "id": "cabbage_peas_sabzi",
+          "name": "양배추 완두콩 사브지",
+          "flavors": [
+            "light",
+            "sweet"
+          ],
+          "ingredients": [
+            "양배추",
+            "완두콩",
+            "생강"
+          ],
+          "seasonings": [
+            "큐민",
+            "강황",
+            "소금",
+            "식용유"
+          ],
+          "description": "기름에 큐민을 볶아 향을 내고 가늘게 썬 양배추와 완두콩을 강황과 함께 익힙니다.",
+          "flavorLevels": {
+            "light": 3,
+            "sweet": 2
+          }
         }
       ]
     },
@@ -2668,6 +2715,28 @@
           "flavorLevels": {
             "savory": 3,
             "umami": 3
+          }
+        },
+        {
+          "id": "beetroot_raita",
+          "name": "비트 라이타",
+          "flavors": [
+            "sour",
+            "cool"
+          ],
+          "ingredients": [
+            "비트",
+            "요거트",
+            "민트"
+          ],
+          "seasonings": [
+            "큐민",
+            "소금"
+          ],
+          "description": "삶아 식힌 비트를 잘게 썰어 요거트와 섞고 볶아 간 큐민을 뿌립니다.",
+          "flavorLevels": {
+            "sour": 3,
+            "cool": 3
           }
         }
       ]
@@ -3299,6 +3368,95 @@
           "flavorLevels": {
             "savory": 4,
             "umami": 3
+          }
+        }
+      ]
+    },
+    "양송이버섯": {
+      "name": "양송이버섯",
+      "recipes": [
+        {
+          "id": "mushroom_matar",
+          "name": "머시룸 마타르(버섯 완두콩 커리)",
+          "flavors": [
+            "umami",
+            "rich"
+          ],
+          "ingredients": [
+            "양송이버섯",
+            "완두콩",
+            "토마토",
+            "양파"
+          ],
+          "seasonings": [
+            "가람마살라",
+            "큐민",
+            "소금",
+            "식용유"
+          ],
+          "description": "양파와 토마토를 졸인 양념에 양송이버섯과 완두콩을 넣어 익힙니다.",
+          "flavorLevels": {
+            "umami": 3,
+            "rich": 3
+          }
+        }
+      ]
+    },
+    "파라타": {
+      "name": "파라타",
+      "recipes": [
+        {
+          "id": "paneer_kathi_roll",
+          "name": "파니르 카티롤",
+          "flavors": [
+            "rich",
+            "refreshing"
+          ],
+          "ingredients": [
+            "파라타",
+            "파니르",
+            "양파",
+            "피망"
+          ],
+          "seasonings": [
+            "가람마살라",
+            "라임즙",
+            "식용유"
+          ],
+          "description": "향신료에 구운 파니르와 피망을 따뜻한 파라타에 올리고 양파와 라임즙을 곁들여 맙니다.",
+          "flavorLevels": {
+            "rich": 3,
+            "refreshing": 2
+          }
+        }
+      ]
+    },
+    "오트밀": {
+      "name": "오트밀",
+      "recipes": [
+        {
+          "id": "masala_oats",
+          "name": "마살라 오트밀죽",
+          "flavors": [
+            "savory",
+            "light"
+          ],
+          "ingredients": [
+            "오트밀",
+            "당근",
+            "완두콩",
+            "양파"
+          ],
+          "seasonings": [
+            "강황",
+            "큐민",
+            "소금",
+            "식용유"
+          ],
+          "description": "잘게 썬 채소를 향신료와 볶은 뒤 물과 귀리를 넣어 걸쭉하게 끓입니다.",
+          "flavorLevels": {
+            "savory": 2,
+            "light": 3
           }
         }
       ]

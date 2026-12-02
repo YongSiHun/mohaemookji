@@ -4782,6 +4782,28 @@
             "umami": 4,
             "light": 3
           }
+        },
+        {
+          "id": "gamtae_myeongran_jumeokbap",
+          "name": "감태명란주먹밥",
+          "flavors": [
+            "salty",
+            "savory"
+          ],
+          "ingredients": [
+            "밥",
+            "감태",
+            "명란젓"
+          ],
+          "seasonings": [
+            "참기름",
+            "깨"
+          ],
+          "description": "구운 명란을 넣어 빚은 주먹밥에 얇게 자른 감태를 둘러 먹습니다.",
+          "flavorLevels": {
+            "salty": 3,
+            "savory": 3
+          }
         }
       ]
     },
@@ -6212,6 +6234,30 @@
             "umami": 3
           },
           "description": "밀가루와 옥수수가루를 섞은 반죽을 얇게 뜯어 채소 국물에 익히는 수제비."
+        },
+        {
+          "id": "dubu_deulkkae_sujebi",
+          "name": "두부들깨수제비",
+          "flavors": [
+            "savory",
+            "rich"
+          ],
+          "ingredients": [
+            "밀가루",
+            "두부",
+            "애호박",
+            "감자"
+          ],
+          "seasonings": [
+            "들깻가루",
+            "국간장",
+            "다진 마늘"
+          ],
+          "description": "애호박과 감자를 끓인 국물에 반죽을 얇게 떼어 넣고 두부와 들깻가루를 더합니다.",
+          "flavorLevels": {
+            "savory": 4,
+            "rich": 3
+          }
         }
       ]
     },
@@ -10294,6 +10340,29 @@
           "flavorLevels": {
             "savory": 4,
             "umami": 3
+          }
+        },
+        {
+          "id": "saeu_yeongeun_sandjeon",
+          "name": "새우연근전",
+          "flavors": [
+            "light",
+            "savory"
+          ],
+          "ingredients": [
+            "연근",
+            "새우",
+            "계란",
+            "밀가루"
+          ],
+          "seasonings": [
+            "소금",
+            "식용유"
+          ],
+          "description": "연근 두 쪽 사이에 다진 새우를 채우고 계란옷을 입혀 지집니다.",
+          "flavorLevels": {
+            "light": 3,
+            "savory": 3
           }
         }
       ]
@@ -14817,6 +14886,30 @@
             "savory": 3,
             "greasy": 3
           }
+        },
+        {
+          "id": "kimchi_biji_bindaetteok",
+          "name": "김치콩비지빈대떡",
+          "flavors": [
+            "savory",
+            "sour"
+          ],
+          "ingredients": [
+            "녹두",
+            "김치",
+            "콩비지",
+            "숙주"
+          ],
+          "seasonings": [
+            "참기름",
+            "소금",
+            "식용유"
+          ],
+          "description": "불려 간 녹두에 콩비지와 잘게 썬 김치, 숙주를 넣어 겉이 바삭하게 지집니다.",
+          "flavorLevels": {
+            "savory": 4,
+            "sour": 2
+          }
         }
       ]
     },
@@ -16010,6 +16103,28 @@
           "flavorLevels": {
             "umami": 4,
             "clean": 2
+          }
+        },
+        {
+          "id": "jogaesal_buchu_juk",
+          "name": "조갯살부추죽",
+          "flavors": [
+            "clean",
+            "umami"
+          ],
+          "ingredients": [
+            "쌀",
+            "바지락살",
+            "부추"
+          ],
+          "seasonings": [
+            "국간장",
+            "참기름"
+          ],
+          "description": "불린 쌀과 바지락살을 볶아 죽을 쑨 뒤 송송 썬 부추를 넣습니다.",
+          "flavorLevels": {
+            "clean": 3,
+            "umami": 4
           }
         }
       ]
@@ -19489,6 +19604,31 @@
           "flavorLevels": {
             "clean": 3,
             "umami": 3
+          }
+        },
+        {
+          "id": "hwangtae_dubu_jjageuri",
+          "name": "황태두부짜글이",
+          "flavors": [
+            "spicy",
+            "umami"
+          ],
+          "ingredients": [
+            "황태채",
+            "두부",
+            "양파",
+            "대파"
+          ],
+          "seasonings": [
+            "고추장",
+            "고춧가루",
+            "국간장",
+            "다진 마늘"
+          ],
+          "description": "황태채와 두부 사이에 양파를 깔고 고추장 국물을 자작하게 부어 끓입니다.",
+          "flavorLevels": {
+            "spicy": 3,
+            "umami": 4
           }
         }
       ]

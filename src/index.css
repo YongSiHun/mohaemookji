@@ -90,7 +90,11 @@ button:disabled {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 34px 38px 36px 16px;
+  margin-block: clamp(16px, 3vw, 36px) var(--space-5);
+  padding: clamp(24px, 4vw, 48px);
+  background: radial-gradient(ellipse at right, #f8dfba, #fff2dd 58%, #fff6e7);
+  border: 1px solid #ead9bd;
+  border-radius: 24px;
   gap: 30px;
 }
 .hero > div {
@@ -115,7 +119,7 @@ h1 {
   margin: 0;
 }
 .bowl-art {
-  width: clamp(220px, 28vw, 340px);
+  width: clamp(170px, 21vw, 254px);
   height: auto;
   flex-shrink: 0;
 }
@@ -124,7 +128,7 @@ h1 {
   border: 1px solid var(--border);
   border-radius: 22px;
   padding: 31px 35px 27px;
-  box-shadow: 0 5px 20px #68432104;
+  box-shadow: 0 6px 24px #68432109;
   scroll-margin-top: 24px;
 }
 .section-label {
@@ -171,7 +175,7 @@ h1 {
 .input-wrap input {
   width: 100%;
   min-width: 0;
-  height: 76px;
+  height: 60px;
   border: 2px solid #cda586;
   border-radius: 14px;
   background: var(--color-canvas);
@@ -347,10 +351,14 @@ h1 {
   color: #9a8070;
 }
 .recipe-card dl {
-  margin: 22px 0 22px;
+  margin: auto 0 20px;
+  border-top: 1px solid var(--border);
+  padding-top: var(--space-4);
   display: grid;
   gap: 14px;
-  flex: 1;
+}
+.recipe-card > :has(+ dl) {
+  margin-bottom: var(--space-4);
 }
 .recipe-card dt {
   font-size: var(--text-helper);
@@ -495,9 +503,6 @@ mark {
   top: 12px;
 }
 @media (max-width: 1000px) {
-  .hero {
-    padding-inline: 8px;
-  }
   .bowl-art {
     width: clamp(160px, 25vw, 250px);
   }
@@ -508,14 +513,12 @@ mark {
     padding: 26px;
   }
 }
-@media (max-width: 760px) {
-  .bowl-art {
-    display: none;
-  }
-}
 @media (max-width: 600px) {
   .hero {
-    padding: 27px 3px 30px;
+    padding: clamp(20px, 5vw, 32px);
+    gap: var(--space-2);
+    margin-bottom: var(--space-4);
+    border-radius: 18px;
   }
   h1 {
     letter-spacing: var(--tracking-heading);
@@ -525,7 +528,7 @@ mark {
     line-height: var(--leading-body);
   }
   .bowl-art {
-    display: none;
+    width: clamp(76px, 20vw, 120px);
   }
   .search-panel {
     padding: clamp(18px, 4vw, 23px) clamp(14px, 3.6vw, 18px);
@@ -544,7 +547,7 @@ mark {
     gap: 11px;
   }
   .input-wrap input {
-    height: 68px;
+    height: 56px;
     padding: 0 48px 0 46px;
   }
   .input-wrap > svg {
@@ -587,6 +590,13 @@ mark {
   }
 }
 
+@media (max-width: 420px) {
+  .bowl-art,
+  .desktop-break {
+    display: none;
+  }
+}
+
 .recipe-link {
   color: inherit;
   text-decoration: none;
@@ -624,9 +634,9 @@ mark {
 
 .search-actions {
   display: grid;
-  grid-template-columns: minmax(44px, 1fr) minmax(0, 260px) minmax(44px, 1fr);
+  grid-template-columns: auto minmax(0, 260px);
   align-items: center;
-  justify-content: center;
+  justify-content: end;
   gap: var(--space-2);
   border-top: 1px solid var(--border);
   margin-top: 25px;
@@ -634,6 +644,7 @@ mark {
 }
 @media (max-width: 600px) {
   .search-actions {
+    grid-template-columns: auto minmax(0, 1fr);
     gap: var(--space-2);
     margin-top: 22px;
     padding-top: 20px;
@@ -669,11 +680,13 @@ mark {
 
 .flavor-groups {
   display: grid;
-  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+  align-items: start;
+  gap: var(--space-3);
 }
 .flavor-group {
   min-width: 0;
-  padding: 18px;
+  padding: 6px 16px;
   border: 1px solid var(--border);
   border-radius: 14px;
   background: #fffcf7;
@@ -694,8 +707,13 @@ mark {
   content: '▾';
   color: var(--color-supporting);
 }
+.flavor-group[open] {
+  padding-bottom: var(--space-3);
+}
 .flavor-group[open] > .flavor-group-summary {
-  margin-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 6px;
+  margin-bottom: var(--space-3);
 }
 .flavor-group[open] > .flavor-group-summary::after {
   content: '▴';
@@ -808,7 +826,7 @@ mark {
     gap: var(--space-3);
   }
   .flavor-group {
-    padding: 12px;
+    padding: 4px 12px;
   }
   .flavor-options {
     gap: var(--space-2);
@@ -886,70 +904,18 @@ mark {
 }
 
 .search-actions .search-reset {
-  position: relative;
-  grid-column: 1;
-  justify-self: start;
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  min-height: 44px;
-  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: var(--text-helper);
+  min-height: 48px;
+  padding: 0 12px;
 }
 .search-reset svg {
   width: 20px;
   height: 20px;
 }
-.search-reset-tooltip {
-  max-width: min(240px, calc(100vw - 64px));
-  position: absolute;
-  bottom: calc(100% + 12px);
-  left: 0;
-  z-index: 10;
-  width: max-content;
-  padding: 10px 14px;
-  border: 1px solid #73513e;
-  border-radius: 12px;
-  background: linear-gradient(135deg, #594031, #38251d);
-  color: #fff9f0;
-  font-size: var(--text-helper);
-  font-weight: var(--weight-medium);
-  line-height: var(--leading-control);
-  white-space: normal;
-  text-align: left;
-  box-shadow:
-    0 8px 20px #38251d24,
-    inset 0 1px 0 #ffffff14;
-  opacity: 0;
-  visibility: hidden;
-  transform: translateY(4px);
-  pointer-events: none;
-  transition:
-    opacity 0.16s ease,
-    transform 0.16s ease,
-    visibility 0.16s;
-}
-.search-reset-tooltip::after {
-  content: '';
-  position: absolute;
-  top: 100%;
-  left: 16px;
-  border: 6px solid transparent;
-  border-top-color: #493225;
-}
-.search-reset:hover .search-reset-tooltip,
-.search-reset:focus-visible .search-reset-tooltip {
-  opacity: 1;
-  visibility: visible;
-  transform: translateY(0);
-}
-@media (prefers-reduced-motion: reduce) {
-  .search-reset-tooltip {
-    transition: none;
-    transform: none;
-  }
-}
-
 .flavor-section-label {
   flex-wrap: wrap;
 }
@@ -1232,6 +1198,13 @@ mark {
   max-width: 820px;
   margin-inline: auto;
 }
+.detail-header {
+  padding: clamp(18px, 3vw, 32px);
+  background: #fff3e2;
+  border: 1px solid #ead9bd;
+  border-radius: 18px;
+  margin-bottom: var(--space-5);
+}
 .detail-header h1 {
   font-size: var(--text-page-title);
   line-height: var(--leading-heading);
@@ -1339,6 +1312,7 @@ mark {
   text-align: right;
 }
 .cooking-steps {
+  list-style: decimal;
   padding-left: 28px;
 }
 .cooking-steps li {

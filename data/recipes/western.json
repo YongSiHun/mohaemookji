@@ -2856,6 +2856,30 @@
             "sweet": 4,
             "savory": 4
           }
+        },
+        {
+          "id": "pea_mint_frittata",
+          "name": "완두콩 민트 프리타타",
+          "flavors": [
+            "refreshing",
+            "savory"
+          ],
+          "ingredients": [
+            "계란",
+            "완두콩",
+            "페타치즈",
+            "민트"
+          ],
+          "seasonings": [
+            "올리브유",
+            "후추",
+            "소금"
+          ],
+          "description": "계란물에 완두콩과 민트 잎을 섞고 페타 치즈를 흩뿌려 속까지 부드럽게 굽습니다.",
+          "flavorLevels": {
+            "refreshing": 2,
+            "savory": 3
+          }
         }
       ]
     },
@@ -3589,6 +3613,31 @@
           "flavorLevels": {
             "savory": 4,
             "umami": 3
+          }
+        },
+        {
+          "id": "mustard_lentil_potato",
+          "name": "머스터드 감자렌틸샐러드",
+          "flavors": [
+            "sour",
+            "light"
+          ],
+          "ingredients": [
+            "감자",
+            "렌틸콩",
+            "적양파",
+            "파슬리"
+          ],
+          "seasonings": [
+            "머스터드",
+            "식초",
+            "올리브유",
+            "소금"
+          ],
+          "description": "삶은 감자가 따뜻할 때 머스터드 드레싱을 입히고 렌틸콩과 다진 적양파를 더합니다.",
+          "flavorLevels": {
+            "sour": 3,
+            "light": 3
           }
         }
       ]
@@ -4425,6 +4474,30 @@
           "flavorLevels": {
             "rich": 4,
             "savory": 3
+          }
+        },
+        {
+          "id": "white_bean_leek_pasta",
+          "name": "리크 흰콩 파스타",
+          "flavors": [
+            "light",
+            "savory"
+          ],
+          "ingredients": [
+            "펜네",
+            "리크",
+            "흰강낭콩",
+            "마늘"
+          ],
+          "seasonings": [
+            "올리브유",
+            "소금",
+            "후추"
+          ],
+          "description": "올리브유에 익힌 리크에 삶은 흰콩을 일부 으깨 넣고 면수를 더해 펜네와 섞습니다.",
+          "flavorLevels": {
+            "light": 3,
+            "savory": 2
           }
         }
       ]
@@ -7270,6 +7343,29 @@
           "flavorLevels": {
             "savory": 3,
             "umami": 3
+          }
+        },
+        {
+          "id": "roasted_grape_ricotta_toast",
+          "name": "구운 포도 리코타토스트",
+          "flavors": [
+            "sweet",
+            "sour"
+          ],
+          "ingredients": [
+            "바게트",
+            "포도",
+            "리코타치즈"
+          ],
+          "seasonings": [
+            "올리브유",
+            "발사믹식초",
+            "후추"
+          ],
+          "description": "포도를 껍질이 살짝 터질 때까지 구워 리코타 치즈를 바른 바게트 위에 올립니다.",
+          "flavorLevels": {
+            "sweet": 3,
+            "sour": 2
           }
         }
       ]
@@ -10615,6 +10711,30 @@
           "flavorLevels": {
             "savory": 4,
             "umami": 3
+          }
+        },
+        {
+          "id": "paprika_cod_chickpeas",
+          "name": "대구 병아리콩 파프리카스튜",
+          "flavors": [
+            "rich",
+            "umami"
+          ],
+          "ingredients": [
+            "대구",
+            "병아리콩",
+            "토마토",
+            "양파"
+          ],
+          "seasonings": [
+            "훈제 파프리카가루",
+            "올리브유",
+            "소금"
+          ],
+          "description": "토마토와 병아리콩을 훈제 파프리카가루와 끓이다가 대구를 얹고 살이 부드럽게 익도록 뜸을 들입니다.",
+          "flavorLevels": {
+            "rich": 3,
+            "umami": 4
           }
         }
       ]
@@ -16002,6 +16122,29 @@
           "flavorLevels": {
             "sweet": 4,
             "savory": 4
+          }
+        },
+        {
+          "id": "baked_pear_crumble",
+          "name": "배 오트밀크럼블",
+          "flavors": [
+            "sweet",
+            "savory"
+          ],
+          "ingredients": [
+            "배",
+            "오트밀",
+            "밀가루"
+          ],
+          "seasonings": [
+            "버터",
+            "계핏가루",
+            "설탕"
+          ],
+          "description": "잘게 썬 배를 오븐 그릇에 담고 버터와 오트밀을 섞은 소보로를 덮어 굽습니다.",
+          "flavorLevels": {
+            "sweet": 4,
+            "savory": 2
           }
         }
       ]

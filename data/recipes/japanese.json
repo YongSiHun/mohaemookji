@@ -3392,6 +3392,51 @@
             "rich": 4,
             "umami": 4
           }
+        },
+        {
+          "id": "yuzu_miso_yaki_onigiri",
+          "name": "유자된장 구운 주먹밥",
+          "flavors": [
+            "savory",
+            "salty"
+          ],
+          "ingredients": [
+            "밥",
+            "유자껍질"
+          ],
+          "seasonings": [
+            "미소된장",
+            "미림",
+            "참기름"
+          ],
+          "description": "단단하게 빚은 주먹밥 표면을 구운 뒤 유자껍질을 섞은 된장을 얇게 발라 한 번 더 굽습니다.",
+          "flavorLevels": {
+            "savory": 3,
+            "salty": 2
+          }
+        },
+        {
+          "id": "shirasu_don",
+          "name": "시라스동(잔멸치 덮밥)",
+          "flavors": [
+            "clean",
+            "umami"
+          ],
+          "ingredients": [
+            "밥",
+            "삶은 잔멸치",
+            "김",
+            "쪽파"
+          ],
+          "seasonings": [
+            "간장",
+            "생강즙"
+          ],
+          "description": "따뜻한 밥에 부드럽게 삶은 잔멸치를 올리고 김과 쪽파, 생강간장을 곁들입니다.",
+          "flavorLevels": {
+            "clean": 3,
+            "umami": 4
+          }
         }
       ]
     },
@@ -5081,6 +5126,29 @@
             "sweet": 3,
             "savory": 3
           }
+        },
+        {
+          "id": "kabocha_salada",
+          "name": "일본식 단호박샐러드",
+          "flavors": [
+            "sweet",
+            "savory"
+          ],
+          "ingredients": [
+            "단호박",
+            "오이",
+            "양파"
+          ],
+          "seasonings": [
+            "마요네즈",
+            "소금",
+            "후추"
+          ],
+          "description": "찐 단호박을 굵게 으깨고 물기를 짠 오이와 양파를 마요네즈에 함께 버무립니다.",
+          "flavorLevels": {
+            "sweet": 3,
+            "savory": 3
+          }
         }
       ]
     },
@@ -6452,6 +6520,90 @@
           "flavorLevels": {
             "sweet": 4,
             "savory": 4
+          }
+        }
+      ]
+    },
+    "표고버섯": {
+      "name": "표고버섯",
+      "recipes": [
+        {
+          "id": "shiitake_nikuzume",
+          "name": "표고버섯 고기소구이",
+          "flavors": [
+            "umami",
+            "sweet"
+          ],
+          "ingredients": [
+            "표고버섯",
+            "다진 돼지고기",
+            "양파",
+            "전분"
+          ],
+          "seasonings": [
+            "간장",
+            "미림",
+            "식용유"
+          ],
+          "description": "표고버섯 안쪽에 고기소를 채워 팬에서 익히고 간장과 미림을 졸여 입힙니다.",
+          "flavorLevels": {
+            "umami": 4,
+            "sweet": 2
+          }
+        }
+      ]
+    },
+    "삼겹살": {
+      "name": "삼겹살",
+      "recipes": [
+        {
+          "id": "butabara_daikon",
+          "name": "부타바라다이콘(삼겹살 무조림)",
+          "flavors": [
+            "rich",
+            "salty"
+          ],
+          "ingredients": [
+            "삼겹살",
+            "무",
+            "생강"
+          ],
+          "seasonings": [
+            "간장",
+            "미림",
+            "설탕"
+          ],
+          "description": "도톰하게 썬 무에 얇은 삼겹살과 생강을 넣고 간장 국물이 스며들도록 졸입니다.",
+          "flavorLevels": {
+            "rich": 3,
+            "salty": 3
+          }
+        }
+      ]
+    },
+    "유부": {
+      "name": "유부",
+      "recipes": [
+        {
+          "id": "aburaage_pizza",
+          "name": "유부 미소치즈구이",
+          "flavors": [
+            "savory",
+            "salty"
+          ],
+          "ingredients": [
+            "유부",
+            "대파",
+            "모차렐라치즈"
+          ],
+          "seasonings": [
+            "미소된장",
+            "미림"
+          ],
+          "description": "펼친 유부에 된장 양념을 바르고 대파와 치즈를 얹어 가장자리가 바삭해질 때까지 굽습니다.",
+          "flavorLevels": {
+            "savory": 4,
+            "salty": 2
           }
         }
       ]

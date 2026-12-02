@@ -452,6 +452,30 @@
             "spicy": 3,
             "savory": 4
           }
+        },
+        {
+          "id": "chipotle_black_bean_tostada",
+          "name": "검은콩 아보카도 토스타다",
+          "flavors": [
+            "spicy",
+            "savory"
+          ],
+          "ingredients": [
+            "토르티야",
+            "검은콩",
+            "아보카도",
+            "양파"
+          ],
+          "seasonings": [
+            "치폴레소스",
+            "라임즙",
+            "소금"
+          ],
+          "description": "바삭하게 구운 토르티야에 으깬 검은콩을 펴 바르고 아보카도와 라임즙을 곁들입니다.",
+          "flavorLevels": {
+            "spicy": 2,
+            "savory": 4
+          }
         }
       ]
     },
@@ -3180,6 +3204,31 @@
             "savory": 4,
             "umami": 3
           }
+        },
+        {
+          "id": "gochujang_shrimp_pita",
+          "name": "고추장 새우 피타",
+          "flavors": [
+            "spicy",
+            "sour"
+          ],
+          "ingredients": [
+            "피타빵",
+            "새우",
+            "오이",
+            "양배추",
+            "요거트"
+          ],
+          "seasonings": [
+            "고추장",
+            "꿀",
+            "레몬즙"
+          ],
+          "description": "고추장과 꿀을 발라 구운 새우를 채소와 함께 피타에 채우고 레몬 요거트를 끼얹습니다.",
+          "flavorLevels": {
+            "spicy": 3,
+            "sour": 2
+          }
         }
       ]
     },
@@ -3382,6 +3431,30 @@
           "flavorLevels": {
             "savory": 3,
             "umami": 3
+          }
+        },
+        {
+          "id": "harissa_lentil_eggs",
+          "name": "하리사 렌틸콩 달걀찜",
+          "flavors": [
+            "spicy",
+            "rich"
+          ],
+          "ingredients": [
+            "렌틸콩",
+            "토마토",
+            "계란",
+            "양파"
+          ],
+          "seasonings": [
+            "하리사",
+            "올리브유",
+            "소금"
+          ],
+          "description": "토마토와 삶은 렌틸콩을 하리사에 졸인 뒤 가운데에 계란을 깨 넣고 뚜껑을 덮어 익힙니다.",
+          "flavorLevels": {
+            "spicy": 3,
+            "rich": 3
           }
         }
       ]
@@ -7958,6 +8031,29 @@
             "spicy": 3,
             "umami": 4
           }
+        },
+        {
+          "id": "roasted_carrot_labneh",
+          "name": "라브네를 곁들인 구운 당근",
+          "flavors": [
+            "sweet",
+            "sour"
+          ],
+          "ingredients": [
+            "당근",
+            "라브네",
+            "피스타치오"
+          ],
+          "seasonings": [
+            "올리브유",
+            "큐민",
+            "소금"
+          ],
+          "description": "큐민을 뿌려 구운 당근을 걸쭉한 요거트 치즈 위에 얹고 피스타치오를 흩뿌립니다.",
+          "flavorLevels": {
+            "sweet": 3,
+            "sour": 2
+          }
         }
       ]
     },
@@ -8017,6 +8113,62 @@
           "flavorLevels": {
             "rich": 3,
             "umami": 4
+          }
+        }
+      ]
+    },
+    "대추야자": {
+      "name": "대추야자",
+      "recipes": [
+        {
+          "id": "tahini_date_oat_balls",
+          "name": "타히니 대추야자 오트볼",
+          "flavors": [
+            "sweet",
+            "savory"
+          ],
+          "ingredients": [
+            "대추야자",
+            "오트밀",
+            "참깨"
+          ],
+          "seasonings": [
+            "타히니",
+            "소금"
+          ],
+          "description": "씨를 뺀 대추야자를 오트밀과 갈아 타히니로 뭉친 뒤 구운 참깨를 입힙니다.",
+          "flavorLevels": {
+            "sweet": 4,
+            "savory": 4
+          }
+        }
+      ]
+    },
+    "퀴노아": {
+      "name": "퀴노아",
+      "recipes": [
+        {
+          "id": "cumin_corn_quinoa",
+          "name": "옥수수 퀴노아 타코볼",
+          "flavors": [
+            "refreshing",
+            "savory"
+          ],
+          "ingredients": [
+            "퀴노아",
+            "옥수수",
+            "검은콩",
+            "토마토"
+          ],
+          "seasonings": [
+            "라임즙",
+            "큐민",
+            "올리브유"
+          ],
+          "description": "익힌 퀴노아 위에 구운 옥수수와 검은콩, 토마토를 나눠 담고 라임 드레싱을 더합니다.",
+          "flavorLevels": {
+            "refreshing": 3,
+            "savory": 3
           }
         }
       ]
