@@ -1,6 +1,5 @@
 import { SiteFooter } from '../components/SiteLayout';
 import { Hero } from '../components/Hero';
-import { RecipeGuide } from '../components/RecipeGuide';
 import { RecipeCard } from '../components/RecipeCard';
 import type { Recipe } from '../types/recipe';
 
@@ -17,14 +16,13 @@ export function StaticHome({ recipes }: { recipes: Recipe[] }) {
           </p>
         </noscript>
         <section aria-labelledby="example-title">
-          <h2 id="example-title">메뉴 고르기 예시</h2>
+          <h2 id="example-title">오늘의 추천 요리</h2>
           <div className="recipe-grid">
             {recipes.map((recipe) => (
               <RecipeCard key={recipe.id} recipe={recipe} keyword="" />
             ))}
           </div>
         </section>
-        <RecipeGuide />
       </main>
       <SiteFooter />
     </>

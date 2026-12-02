@@ -164,8 +164,8 @@ test('대표 3종과 기존 요리 모두 상세 화면에서 렌더링하며 �
     }
     const legacy = recipes.find((r) => !r.content)!;
     const html = renderToStaticMarkup(createElement(RecipeDetail, { recipe: legacy, recipes: [] }));
-    assert.match(html, /아직 단계별 조리법과 계량 정보는 제공하지 않으며/);
-    assert.doesNotMatch(html, /만드는 순서|예상 총 시간|기준 분량|보관 안내|recipe-photo/);
+    assert.match(html, /이 메뉴는 대표 재료만 안내해요/);
+    assert.doesNotMatch(html, /만드는 순서|예상 조리 시간|기준 분량|보관 안내|recipe-photo/);
     assert.ok(!getRecipeMetadata(legacy).title.includes('조리법'));
   } finally {
     await server.close();

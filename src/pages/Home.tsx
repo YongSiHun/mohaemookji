@@ -10,7 +10,6 @@ import { MenuSearchPanel } from '../components/MenuSearchPanel';
 import { ActiveConditions } from '../components/ActiveConditions';
 import { MenuResults } from '../components/MenuResults';
 import { RefreshButton } from '../components/RefreshButton';
-import { RecipeGuide } from '../components/RecipeGuide';
 
 /** 홈 화면 조합 */
 export default function Home() {
@@ -34,11 +33,11 @@ export default function Home() {
   /** 검색 적용·결과 이동 */
   function apply(query: SearchQuery, scroll = true) {
     search.apply(query);
-    recommended.refresh();
     const shouldSkipScroll = !scroll;
     if (shouldSkipScroll) return;
     requestAnimationFrame(() => {
       const prefersReducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      resultRef.current?.focus({ preventScroll: true });
       resultRef.current?.scrollIntoView({
         behavior: prefersReducedMotion ? 'instant' : 'smooth',
         block: 'start',
@@ -73,23 +72,24 @@ export default function Home() {
         <section
           className="results"
           ref={resultRef}
+          tabIndex={-1}
           aria-labelledby="results-title"
           aria-busy={isLoading}
         >
           <div className="results-heading">
-            <div>
-              <p className="eyebrow">YOUR NEXT MEAL</p>
-              <div className="candidate-heading">
-                <h2 id="results-title">오늘의 메뉴 후보</h2>
-                <RefreshButton
-                  onClick={search.refresh}
-                  disabled={!isReady}
-                  label="오늘의 메뉴 후보 새로고침"
-                />
-              </div>
+            <div className="candidate-heading">
+              <h2 id="results-title">오늘의 메뉴 후보</h2>
+              <RefreshButton
+                onClick={search.refresh}
+                disabled={search.total < 2}
+                label="오늘의 메뉴 후보 새로고침"
+              />
             </div>
             {isReady && (
-              <span className="results-note">마음에 드는 메뉴를 골라 레시피를 만나보세요.</span>
+              <span className="results-note">
+                전체 {search.total.toLocaleString('ko-KR')}개 중 {search.visibleRecipes.length}개
+                표시
+              </span>
             )}
           </div>
           <ActiveConditions query={search.applied} onApply={apply} />
@@ -107,7 +107,6 @@ export default function Home() {
             onReset={reset}
           />
         </section>
-        <RecipeGuide />
       </main>
       <SiteFooter />
     </>

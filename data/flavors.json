@@ -1,27 +1,27 @@
 [
   {
     "id": "spicy",
-    "name": "매운"
+    "name": "매운맛"
   },
   {
     "id": "sweet",
-    "name": "단"
+    "name": "단맛"
   },
   {
     "id": "sour",
-    "name": "새콤한"
+    "name": "새콤한 맛"
   },
   {
     "id": "refreshing",
-    "name": "상큼한"
+    "name": "상큼한 맛"
   },
   {
     "id": "sweet_sour",
-    "name": "새콤달콤한"
+    "name": "새콤달콤한 맛"
   },
   {
     "id": "salty",
-    "name": "짠"
+    "name": "짠맛"
   },
   {
     "id": "umami",
@@ -29,30 +29,30 @@
   },
   {
     "id": "bitter",
-    "name": "쓴"
+    "name": "쓴맛"
   },
   {
     "id": "cool",
-    "name": "시원한"
+    "name": "시원한 맛"
   },
   {
     "id": "savory",
-    "name": "고소한"
+    "name": "고소한 맛"
   },
   {
     "id": "rich",
-    "name": "진한"
+    "name": "진한 맛"
   },
   {
     "id": "light",
-    "name": "담백한"
+    "name": "담백한 맛"
   },
   {
     "id": "greasy",
-    "name": "기름진"
+    "name": "기름진 맛"
   },
   {
     "id": "clean",
-    "name": "깔끔한"
+    "name": "깔끔한 맛"
   }
 ]

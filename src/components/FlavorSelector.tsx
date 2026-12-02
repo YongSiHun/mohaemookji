@@ -2,8 +2,7 @@ import { useState } from 'react';
 import type { FlavorSelectorProps } from '../types/components';
 import type { FlavorLevel } from '../types/recipe';
 import { selectFlavorLevel, toggleFlavorInclusion } from '../services/flavorSelection';
-import { getFlavorName } from '../services/flavorCatalog';
-import { flavorGroups as groups } from '../services/flavorCatalog';
+import { getFlavorName, flavorGroups as groups } from '../services/flavorCatalog';
 
 const levels: FlavorLevel[] = [1, 2, 3, 4, 5];
 
@@ -24,7 +23,7 @@ function FlavorStars({
     <div
       className="flavor-level-input"
       role="group"
-      aria-label={name + ' 맛 강도 선택'}
+      aria-label={name + ' 강도 선택'}
       onMouseLeave={() => onHover(undefined)}
     >
       {levels.map((value) => {
@@ -34,7 +33,7 @@ function FlavorStars({
             key={value}
             type="button"
             className={'flavor-star-button' + (filled ? ' filled' : '')}
-            aria-label={name + ' 맛 강도 ' + value + '/5 선택'}
+            aria-label={name + ' 강도 ' + value + '/5 선택'}
             aria-pressed={level === value}
             onMouseEnter={() => onHover(value)}
             onClick={() => onChoose(value)}
@@ -87,7 +86,7 @@ function FlavorOption({ id, query, onChange }: FlavorSelectorProps & { id: strin
       <button
         type="button"
         className="flavor-card-select"
-        aria-label={name + ' 맛 포함 선택 (별 0개, 강도 제한 없음)'}
+        aria-label={name + ' 선택 (모든 강도)'}
         aria-pressed={included}
         onClick={() => onChange(toggleFlavorInclusion(query, id))}
       />

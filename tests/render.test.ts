@@ -19,7 +19,6 @@ test('화면 통합: 검색 폼·조건·상태별 결과·유튜브 링크·안
     const { MenuSearchPanel } = await server.ssrLoadModule('/src/components/MenuSearchPanel.tsx');
     const { ActiveConditions } = await server.ssrLoadModule('/src/components/ActiveConditions.tsx');
     const { MenuResults } = await server.ssrLoadModule('/src/components/MenuResults.tsx');
-    const { RecipeGuide } = await server.ssrLoadModule('/src/components/RecipeGuide.tsx');
     const { default: Home } = await server.ssrLoadModule('/src/pages/Home.tsx');
     const recipes = JSON.parse(
       await readFile(new URL('../public/data/recipe_index.json', import.meta.url), 'utf8'),
@@ -40,13 +39,13 @@ test('화면 통합: 검색 폼·조건·상태별 결과·유튜브 링크·안
     );
     assert.match(panel, /1개 선택됨/);
     assert.match(panel, /class="secondary-button search-reset" aria-label="검색 조건 초기화"/);
-    assert.ok(panel.includes('class="step">01</span><label for="ingredient"'));
-    assert.ok(panel.includes('class="step">02</span><h2>어떤 맛이 당기세요'));
+    assert.match(panel, /<label for="ingredient">어떤 재료로 요리할까요/);
+    assert.match(panel, /<h2>어떤 맛이 당기세요/);
     assert.ok(panel.indexOf('id="ingredient"') < panel.indexOf('class="flavor-groups"'));
     assert.ok(panel.indexOf('추천 검색어') < panel.indexOf('class="flavor-groups"'));
     assert.match(panel, /추천 검색어 새로고침/);
     assert.match(panel, /예: 돼지고기, 김치, 고춧가루/);
-    assert.match(panel, /재료가 여러 개라면 쉼표/);
+    assert.match(panel, /쉼표로 나누면/);
     assert.doesNotMatch(panel, /선택 사항/);
     const loadingPanel = renderToStaticMarkup(
       createElement(MenuSearchPanel, {
@@ -78,7 +77,7 @@ test('화면 통합: 검색 폼·조건·상태별 결과·유튜브 링크·안
     );
     assert.match(errorPanel, /데이터 다시 불러오기/);
     assert.match(errorPanel, /role="alert"/);
-    assert.match(errorPanel, /추천 검색어를 불러오지 못했어요/);
+    assert.doesNotMatch(errorPanel, /추천 검색어 새로고침/);
     assert.match(errorPanel, /aria-busy="false"/);
     const conditions = renderToStaticMarkup(
       createElement(ActiveConditions, { query, onApply: noop }),
@@ -117,9 +116,6 @@ test('화면 통합: 검색 폼·조건·상태별 결과·유튜브 링크·안
     const empty = renderToStaticMarkup(createElement(MenuResults, { ...props, recipes: [] }));
     assert.match(empty, /조건에 맞는 요리를 찾지 못했어요/);
     assert.match(empty, /검색 조건 초기화/);
-    const guide = renderToStaticMarkup(createElement(RecipeGuide));
-    assert.match(guide, /메뉴는 모해묵지에서 발견하고/);
-    assert.match(guide, /카드를 클릭하면 요리 상세 페이지/);
     const home = renderToStaticMarkup(createElement(Home));
     assert.match(home, /오늘의 메뉴 후보 새로고침/);
     assert.doesNotMatch(home, /2000/);

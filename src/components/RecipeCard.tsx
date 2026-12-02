@@ -42,12 +42,15 @@ export const RecipeCard = memo(function RecipeCard({ recipe, keyword }: RecipeCa
     <article className="recipe-card">
       <div className="card-top">
         <span className="cuisine">{cuisineNames[recipe.cuisine]}</span>
-        <span className="card-decoration" aria-hidden="true">
-          ↗
-        </span>
       </div>
       <h3>
-        <Highlight text={recipe.name} keyword={keyword} />
+        <a
+          className="recipe-link"
+          href={getRecipePath(recipe)}
+          aria-label={recipe.name + ' 요리 상세 보기'}
+        >
+          <Highlight text={recipe.name} keyword={keyword} />
+        </a>
       </h3>
       <FlavorRatings recipe={recipe} />
       {description && <p className="recipe-description">{description}</p>}
@@ -69,22 +72,15 @@ export const RecipeCard = memo(function RecipeCard({ recipe, keyword }: RecipeCa
             <IngredientLine items={recipe.ingredients} keyword={keyword} />
           </dd>
         </div>
-        <div>
-          <dt>소스</dt>
-          <dd>
-            <IngredientLine items={recipe.seasonings} keyword={keyword} />
-          </dd>
-        </div>
+        {recipe.seasonings.length > 0 && (
+          <div>
+            <dt>양념·소스</dt>
+            <dd>
+              <IngredientLine items={recipe.seasonings} keyword={keyword} />
+            </dd>
+          </div>
+        )}
       </dl>
-      <a
-        className="recipe-overlay"
-        href={getRecipePath(recipe)}
-        aria-label={recipe.name + ' 요리 상세 보기'}
-      >
-        <span className="recipe-overlay-label" aria-hidden="true">
-          요리 상세 보기 →
-        </span>
-      </a>
     </article>
   );
 });

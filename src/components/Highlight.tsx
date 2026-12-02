@@ -4,6 +4,8 @@ import { getHighlightSpans } from '../services/highlight';
 
 /** 검색어 강조 */
 export function Highlight({ text, keyword }: HighlightProps) {
+  const plainText = keyword.length === 0;
+  if (plainText) return text;
   const merged = getHighlightSpans(text, keyword);
   const content = [];
   let start = 0;

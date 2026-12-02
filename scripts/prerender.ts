@@ -41,10 +41,15 @@ const template = (await readFile('dist/index.html', 'utf8'))
   .replace(/<link rel="canonical"[^>]*>/g, '')
   .replace(/<meta property="og:url"[^>]*>/g, '')
   .replaceAll('content="/social-preview.jpg"', 'content="' + escape(origin + previewPath) + '"');
-const withBody = (html: string, body: string) =>
+const withBody = (html: string, body: string, interactive = false) =>
   html.replace(
     /<!--app-start-->[\s\S]*?<!--app-end-->/,
-    () => '<!--app-start--><div id="root">' + body + '</div><!--app-end-->',
+    () =>
+      '<!--app-start--><div id="root"' +
+      (interactive ? '' : ' data-static-page') +
+      '>' +
+      body +
+      '</div><!--app-end-->',
   );
 const recipes = JSON.parse(await readFile('public/data/recipe_index.json', 'utf8')) as Recipe[];
 const recipePages = recipes.map(getRecipeMetadata);
@@ -92,7 +97,7 @@ try {
     const home = page.path === '/';
     const recipe = recipeByPath.get(page.path);
     const body = renderBody(page.path, recipe);
-    let html = withBody(template, body)
+    let html = withBody(template, body, home)
       .replace(/<title>.*?<\/title>/, '<title>' + escape(page.title) + '</title>')
       .replace(
         /(<meta (?:name="description"|property="og:description") content=")[^"]*("\s*\/?>)/g,

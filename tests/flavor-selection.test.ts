@@ -179,7 +179,7 @@ test('14가지 맛 카드에 별 다섯 개씩 제공하고 현재 강도와 적
     const html = renderToStaticMarkup(createElement(FlavorSelector, { query, onChange: () => {} }));
     assert.equal((html.match(/class="flavor-star-button/g) ?? []).length, 70);
     assert.equal((html.match(/class="flavor-star-button filled"/g) ?? []).length, 3);
-    assert.match(html, /aria-label="매운 맛 강도 3\/5 선택" aria-pressed="true"/);
+    assert.match(html, /aria-label="매운맛 강도 3\/5 선택" aria-pressed="true"/);
     assert.doesNotMatch(html, /flavor-expand-button|flavor-level-panel/);
     const groupCount = (html.match(/<details class="flavor-group"/g) ?? []).length;
     assert.ok(groupCount > 0);
@@ -189,16 +189,12 @@ test('14가지 맛 카드에 별 다섯 개씩 제공하고 현재 강도와 적
     assert.match(html, /class="flavor-level-value">3\/5/);
     assert.doesNotMatch(html, /flavor-any-level|강도 무관/);
     assert.equal((html.match(/class="flavor-card-select"/g) ?? []).length, 14);
-    assert.ok(html.includes('aria-label="매운 맛 포함 선택 (별 0개, 강도 제한 없음)"'));
+    assert.ok(html.includes('aria-label="매운맛 선택 (모든 강도)"'));
     const includedQuery = toggleFlavorInclusion(query, 'spicy');
     const includedHtml = renderToStaticMarkup(
       createElement(FlavorSelector, { query: includedQuery, onChange: () => {} }),
     );
-    assert.ok(
-      includedHtml.includes(
-        'aria-label="매운 맛 포함 선택 (별 0개, 강도 제한 없음)" aria-pressed="true"',
-      ),
-    );
+    assert.ok(includedHtml.includes('aria-label="매운맛 선택 (모든 강도)" aria-pressed="true"'));
     assert.doesNotMatch(includedHtml, /flavor-star-button filled/);
     const conditions = renderToStaticMarkup(
       createElement(ActiveConditions, { query, onApply: () => {} }),

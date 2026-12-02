@@ -63,7 +63,7 @@ function RecipeFacts({ content }: { content?: RecipeContent }) {
     <dl className="recipe-facts">
       {content.totalMinutes && (
         <div>
-          <dt>예상 총 시간</dt>
+          <dt>예상 조리 시간</dt>
           <dd>약 {content.totalMinutes}분</dd>
         </div>
       )}
@@ -141,7 +141,7 @@ function RecipeBody({ recipe }: { recipe: Recipe }) {
               ))}
             </ol>
           </section>
-          <Advice title="실패를 줄이는 요리 팁" items={content.tips} />
+          <Advice title="요리 팁" items={content.tips} />
           <Advice title="재료가 없다면" items={content.substitutions} />
           {content.storage && (
             <section>
@@ -170,11 +170,8 @@ function RecipeBody({ recipe }: { recipe: Recipe }) {
         </>
       ) : (
         <section className="summary-only">
-          <h2>메뉴 선택에 참고하세요</h2>
-          <p>
-            아래는 이 메뉴에 등록된 대표 구성입니다. 아직 단계별 조리법과 계량 정보는 제공하지
-            않으며, 실제 조리에 필요한 전체 재료를 뜻하지 않습니다.
-          </p>
+          <h2>대표 재료와 양념</h2>
+          <p>이 메뉴는 대표 재료만 안내해요. 분량과 조리법은 아래에서 영상으로 찾아보세요.</p>
           <div className="detail-ingredients">
             <Amounts title="대표 재료" items={recipe.ingredients.map((name) => ({ name }))} />
             <Amounts title="대표 양념·소스" items={recipe.seasonings.map((name) => ({ name }))} />
@@ -183,7 +180,6 @@ function RecipeBody({ recipe }: { recipe: Recipe }) {
       )}
       <section className="detail-youtube">
         <h2>영상으로 더 살펴보기</h2>
-        <p>다른 조리 방식이나 손질 동작은 YouTube 검색 결과에서 참고할 수 있습니다.</p>
         <a
           className="secondary-button detail-button"
           href={getYouTubeRecipeUrl(recipe.name)}
@@ -214,7 +210,7 @@ export function RecipeDetail({ recipe, recipes }: { recipe: Recipe; recipes: rea
         {related.length > 0 && (
           <section className="related-recipes">
             <h2>함께 비교할 메뉴</h2>
-            <p>공통 재료와 맛, 같은 권역·분류를 기준으로 골랐어요.</p>
+            <p>재료나 맛, 요리 종류가 비슷한 메뉴예요.</p>
             <div className="recipe-grid">
               {related.map((item) => (
                 <RecipeCard key={item.id} recipe={item} keyword="" />

@@ -52,6 +52,7 @@ export function useMenuSearch(recipes: readonly Recipe[]) {
     applied,
     suggestions,
     visibleRecipes,
+    total: candidates.length,
     hasNext,
     apply,
     refresh,

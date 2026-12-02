@@ -24,6 +24,7 @@ export function IngredientSearch(props: IngredientSearchProps) {
     handleChange,
     handleKeyDown,
   } = useIngredientAutocomplete(props);
+  const activeKeyword = getActiveKeyword(value);
   return (
     <div className="autocomplete" ref={container} onBlur={handleBlur}>
       <div className="input-wrap">
@@ -91,7 +92,7 @@ export function IngredientSearch(props: IngredientSearchProps) {
                   ⌕
                 </span>
                 <span>
-                  <Highlight text={keyword} keyword={getActiveKeyword(value)} />
+                  <Highlight text={keyword} keyword={activeKeyword} />
                 </span>
                 <span className="suggestion-arrow" aria-hidden="true">
                   ↖

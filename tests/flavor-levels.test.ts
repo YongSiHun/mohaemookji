@@ -72,7 +72,7 @@ test('카드와 상세 화면은 강도를 별 다섯 칸과 접근성 설명으
   try {
     const { FlavorRatings } = await server.ssrLoadModule('/src/components/FlavorRatings.tsx');
     const html = renderToStaticMarkup(createElement(FlavorRatings, { recipe }));
-    assert.match(html, /매운 맛 강도 1\/5/);
+    assert.match(html, /매운맛 강도 1\/5/);
     assert.match(html, /고소한 맛 강도 5\/5/);
     assert.match(html, /★★★★★/);
     assert.match(html, /☆☆☆☆/);

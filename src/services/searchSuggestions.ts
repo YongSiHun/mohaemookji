@@ -29,7 +29,10 @@ const preparedIndexes = new WeakMap<readonly string[], PreparedSuggestion[]>();
 function prepareSuggestions(index: readonly string[]): PreparedSuggestion[] {
   const cached = preparedIndexes.get(index);
   if (cached) return cached;
-  const prepared = index.map((label) => ({ label, value: normalize(label) }));
+  // 같은 관련도 안에서의 순서는 검색어와 무관하므로 한 번만 정렬한다.
+  const prepared = index
+    .map((label) => ({ label, value: normalize(label) }))
+    .sort((a, b) => a.label.length - b.label.length || compareText(a.label, b.label));
   preparedIndexes.set(index, prepared);
   return prepared;
 }
@@ -51,20 +54,20 @@ export function suggestSearchTerms(
   limit = SUGGESTION_LIMIT,
 ): string[] {
   const query = normalize(getActiveKeyword(keyword));
+  const empty = !query || limit <= 0;
+  if (empty) return [];
   const previous = new Set(
     parseIngredientKeywords(keyword.split(/[,，]/).slice(0, -1).join(',')).flatMap(queryTerms),
   );
-  const cannotSuggest = !query || limit <= 0;
-  if (cannotSuggest) return [];
+  previous.add(query);
   const terms = queryTerms(query);
-  return prepareSuggestions(index)
-    .map(({ label, value }) => ({ label, value, rank: rankSuggestion(value, terms) }))
-    .filter(
-      (item) => item.value !== query && !previous.has(item.value) && Number.isFinite(item.rank),
-    )
-    .sort(
-      (a, b) => a.rank - b.rank || a.label.length - b.label.length || compareText(a.label, b.label),
-    )
-    .slice(0, Math.floor(limit))
-    .map((item) => item.label);
+  const buckets: string[][] = [[], [], []];
+  prepareSuggestions(index).forEach(({ label, value }) => {
+    const excluded = previous.has(value);
+    if (excluded) return;
+    const bucket = buckets[rankSuggestion(value, terms)];
+    const hasRoom = bucket && bucket.length < limit;
+    if (hasRoom) bucket.push(label);
+  });
+  return buckets.flat().slice(0, Math.floor(limit));
 }

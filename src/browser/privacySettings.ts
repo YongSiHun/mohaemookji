@@ -6,7 +6,12 @@ function showUnavailable(status: HTMLElement | null) {
   guide.textContent = '광고 설정 방법 보기';
   status.replaceChildren(document.createTextNode('지금은 광고 설정 창을 열 수 없습니다. '), guide);
 }
-window.addEventListener('open-ad-privacy', () => {
+document.addEventListener('click', (event) => {
+  const settings = event.target instanceof Element && event.target.closest('[data-ad-privacy]');
+  if (settings) openPrivacySettings();
+});
+
+function openPrivacySettings() {
   const cmp = window.googlefc;
   const status = document.getElementById('ad-privacy-status');
   const unavailable = !cmp?.showRevocationMessage;
@@ -14,4 +19,4 @@ window.addEventListener('open-ad-privacy', () => {
   status?.replaceChildren();
   cmp.callbackQueue ??= [];
   cmp.callbackQueue.push({ CONSENT_API_READY: () => cmp.showRevocationMessage?.() });
-});
+}

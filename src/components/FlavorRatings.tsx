@@ -12,7 +12,7 @@ export function FlavorRatings({ recipe }: { recipe: Recipe }) {
           <span
             className="flavor-rating"
             key={id}
-            aria-label={level ? name + ' 맛 강도 ' + level + '/5 (예상)' : name}
+            aria-label={level ? name + ' 강도 ' + level + '/5 (예상)' : name}
           >
             <span>{name}</span>
             {level && (
